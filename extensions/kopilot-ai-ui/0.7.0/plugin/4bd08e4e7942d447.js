@@ -1,0 +1,1 @@
+import o from"./Tooltip-hllOJl_1.js";o.install=l=>{l.component(o.__name,o)};export{o as default};

@@ -1,0 +1,1 @@
+import o from"./Tooltip-BM5HqCxm.js";o.install=t=>{t.component(o.__name,o)};export{o as default};

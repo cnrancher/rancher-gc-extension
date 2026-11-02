@@ -1,0 +1,1 @@
+import e from"./CodeBlockNode-C1LNCDc_.js";e.install=o=>{o.component(e.__name,e)};export{e as default};

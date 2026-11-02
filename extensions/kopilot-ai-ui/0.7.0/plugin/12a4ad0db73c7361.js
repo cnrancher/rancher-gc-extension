@@ -1,0 +1,1 @@
+import e from"./CodeBlockNode-Cfe9obkl.js";e.install=o=>{o.component(e.__name,e)};export{e as default};
