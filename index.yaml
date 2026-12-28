@@ -13,6 +13,29 @@ entries:
       catalog.cattle.io/ui-component: plugins
       catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 4.0.0'
     apiVersion: v2
+    appVersion: 0.7.2
+    created: "2026-12-28T09:37:26.120055+08:00"
+    description: Delivers context-aware guidance and real-time troubleshooting for
+      cluster workloads
+    digest: 7e610f5de8860da0e7d05d9a83af6955e7cad9c9221f0d8c6d89bce875254a66
+    icon: https://raw.githubusercontent.com/cnrancher/rancher-gc-extension/main/icons/kopilot-ai-ui/0.7.2-extention-logo.svg
+    name: kopilot-ai-ui
+    type: application
+    urls:
+    - assets/kopilot-ai-ui/kopilot-ai-ui-0.7.2.tgz
+    version: 0.7.2
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/display-name: SUSE AI Assistant GC
+      catalog.cattle.io/namespace: cattle-ui-plugin-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux, windows
+      catalog.cattle.io/prime-only: "true"
+      catalog.cattle.io/rancher-version: '>= 2.13.0'
+      catalog.cattle.io/scope: management
+      catalog.cattle.io/ui-component: plugins
+      catalog.cattle.io/ui-extensions-version: '>= 3.0.0 < 4.0.0'
+    apiVersion: v2
     appVersion: 0.7.0
     created: "2026-11-02T20:12:02.840873+08:00"
     description: Delivers context-aware guidance and real-time troubleshooting for
@@ -47,4 +70,4 @@ entries:
     urls:
     - assets/kopilot-ai-ui/kopilot-ai-ui-0.6.1.tgz
     version: 0.6.1
-generated: "2026-11-02T20:12:02.839993+08:00"
+generated: "2026-12-28T09:37:26.119788+08:00"
